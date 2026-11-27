@@ -11,7 +11,7 @@
   <a href="https://huggingface.co/jdominick05"><img src="https://img.shields.io/badge/Hugging%20Face-jdominick05-ffb547?style=flat-square&labelColor=1b1e24&logo=huggingface&logoColor=white" alt="Hugging Face: jdominick05"></a>
   <a href="https://pypi.org/project/caminus/"><img src="https://img.shields.io/badge/PyPI-caminus-ffb547?style=flat-square&labelColor=1b1e24&logo=pypi&logoColor=white" alt="PyPI: caminus"></a>
   <a href="https://github.com/jdominick05/portfolio"><img src="https://img.shields.io/badge/portfolio-agent%20evals-ffb547?style=flat-square&labelColor=1b1e24&logo=github&logoColor=white" alt="portfolio: agent evals"></a>
-  <a href="mailto:j.dominick2005@proton.me"><img src="https://img.shields.io/badge/email-j.dominick2005%40proton.me-ffb547?style=flat-square&labelColor=1b1e24&logo=protonmail&logoColor=white" alt="email: j.dominick2005@proton.me"></a>
+  <a href="mailto:jmdominick@proton.me"><img src="https://img.shields.io/badge/email-jmdominick%40proton.me-ffb547?style=flat-square&labelColor=1b1e24&logo=protonmail&logoColor=white" alt="email: jmdominick@proton.me"></a>
   <img src="https://img.shields.io/badge/Discord-exalted__._-ffb547?style=flat-square&labelColor=1b1e24&logo=discord&logoColor=white" alt="Discord: exalted_._">
   <img src="https://img.shields.io/badge/based%20in-Maryland-8b8f98?style=flat-square&labelColor=1b1e24" alt="based in Maryland">
 </p>
