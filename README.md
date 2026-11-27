@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://huggingface.co/jdominick05"><img src="https://img.shields.io/badge/Hugging%20Face-jdominick05-ffb547?style=flat-square&labelColor=1b1e24&logo=huggingface&logoColor=white" alt="Hugging Face: jdominick05"></a>
   <a href="https://pypi.org/project/caminus/"><img src="https://img.shields.io/badge/PyPI-caminus-ffb547?style=flat-square&labelColor=1b1e24&logo=pypi&logoColor=white" alt="PyPI: caminus"></a>
+  <a href="https://github.com/jdominick05/portfolio"><img src="https://img.shields.io/badge/portfolio-agent%20evals-ffb547?style=flat-square&labelColor=1b1e24&logo=github&logoColor=white" alt="portfolio: agent evals"></a>
   <a href="mailto:j.dominick2005@proton.me"><img src="https://img.shields.io/badge/email-j.dominick2005%40proton.me-ffb547?style=flat-square&labelColor=1b1e24&logo=protonmail&logoColor=white" alt="email: j.dominick2005@proton.me"></a>
   <img src="https://img.shields.io/badge/Discord-exalted__._-ffb547?style=flat-square&labelColor=1b1e24&logo=discord&logoColor=white" alt="Discord: exalted_._">
   <img src="https://img.shields.io/badge/based%20in-Maryland-8b8f98?style=flat-square&labelColor=1b1e24" alt="based in Maryland">
@@ -19,9 +20,10 @@
 
 - **I tune local AI for the hardware it runs on.** Mostly large mixture-of-experts language models on two Radeon cards, and vision models on the NPU inside a Ryzen AI chip.
 - **I build with AI coding agents.** I decide what to build, write the specs and tests, and run everything on my own machines; agents (Claude Code, and Qwen Code running on my own engine) write most of the code.
+- **I test the agents I work with.** I design task suites and graders (agents write the code) that catch an agent claiming work it did not do, and I make agents prove their claims with measurements. Case studies and a sample evaluation task: [**portfolio**](https://github.com/jdominick05/portfolio).
 - **I publish the evidence.** Benchmarks in these repos come with their method and logs, including the cases where AMD's own stack or upstream llama.cpp still wins.
 - **Security background:** CyberPatriot, and the National Cyber League (2021, my team placed in the top 100 in Georgia).
-- **Looking for IT support / help desk work**, remote or around Maryland.
+- **Looking for work building evaluations for AI coding agents**, and open to IT support roles. Remote, around Maryland, or relocating.
 
 ## Projects
 
